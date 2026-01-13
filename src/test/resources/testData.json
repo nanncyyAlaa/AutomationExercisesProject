@@ -1,0 +1,21 @@
+[
+  {
+    "gender": "Mrs.",
+    "SignUpName": "Nancy",
+    "SignUpEmail": "nancyAlaa5_test2@mail.com",
+    "password": "123456",
+    "day": "10",
+    "month": "5",
+    "year": "1999",
+    "firstName": "Nancy",
+    "lastName": "Alaa",
+    "company": "TestCompany",
+    "address1": "Nasr City",
+    "address2": "Cairo",
+    "country": "Canada",
+    "state": "Ontario",
+    "city": "Toronto",
+    "zipcode": "12345",
+    "mobileNumber": "01012345678"
+  }
+]

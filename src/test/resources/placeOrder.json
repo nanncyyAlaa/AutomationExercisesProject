@@ -1,0 +1,30 @@
+[
+  {
+    "LogInEmail": "nancy_test3@mail.com",
+    "LogInPassword": "123456",
+    "gender": "Mrs.",
+    "SignUpName": "nancy",
+    "SignUpEmail": "nancy_test209@mail.com",
+    "password": "654321",
+    "day": "15",
+    "month": "6",
+    "year": "1998",
+    "firstName": "Nancy",
+    "lastName": "Alaa",
+    "company": "AutomationInc",
+    "address1": "Maadi",
+    "address2": "Cairo",
+    "country": "India",
+    "state": "Delhi",
+    "city": "New Delhi",
+    "zipcode": "54321",
+    "mobileNumber": "01198765432",
+    "comment": "please leave order in door",
+    "namePayment": "Nancy",
+    "cardNumber": "12345816",
+    "cvc": "232",
+    "ExpiryM": "10",
+    "ExpiryY": "2028"
+
+  }
+]
